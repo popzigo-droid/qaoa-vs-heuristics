@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qaoa-vs-heuristics"
+version = "1.0.0"
+description = "Deterministic Clifford+T/reversible circuit compiler and QAOA vs. classical MaxCut/QUBO benchmark suite."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["numpy>=1.24", "scipy>=1.10"]
+plot = ["pillow>=10.0"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+qaoa-bench = "qaoa_bench.benchmark_runner:main"
+
+[tool.setuptools.packages.find]
+include = ["qaoa_bench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
