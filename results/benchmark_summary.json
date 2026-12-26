@@ -1,0 +1,2531 @@
+{
+  "package": "qaoa-vs-heuristics",
+  "version": "1.0.0",
+  "license": "MIT",
+  "seed": 42,
+  "quick_mode": false,
+  "n_instances": 9,
+  "node_range": "8..10",
+  "overall_mean_approx_ratio": {
+    "QAOA p=1": 0.793707,
+    "QAOA p=2": 0.874242,
+    "QAOA p=3": 0.92088,
+    "GW-SDP": 1.0,
+    "Tabu": 1.0,
+    "SA": 1.0
+  },
+  "family_approx_ratios": {
+    "erdos_renyi": {
+      "QAOA p=1": 0.785306,
+      "QAOA p=2": 0.8651,
+      "QAOA p=3": 0.913996,
+      "GW-SDP": 1.0,
+      "Tabu": 1.0,
+      "SA": 1.0
+    },
+    "d_regular": {
+      "QAOA p=1": 0.818414,
+      "QAOA p=2": 0.903565,
+      "QAOA p=3": 0.943509,
+      "GW-SDP": 1.0,
+      "Tabu": 1.0,
+      "SA": 1.0
+    },
+    "weighted": {
+      "QAOA p=1": 0.777401,
+      "QAOA p=2": 0.85406,
+      "QAOA p=3": 0.905134,
+      "GW-SDP": 1.0,
+      "Tabu": 1.0,
+      "SA": 1.0
+    }
+  },
+  "min_compiler_fidelity": 0.9999999999999929,
+  "compiler_suite_totals": {
+    "raw_t_count": 162,
+    "opt_t_count": 6,
+    "raw_two_qubit": 210,
+    "opt_two_qubit": 46,
+    "raw_gate_count": 480,
+    "opt_gate_count": 117,
+    "raw_depth": 334,
+    "opt_depth": 74,
+    "t_count_reduction_pct": 96.3,
+    "two_qubit_reduction_pct": 78.1,
+    "gate_count_reduction_pct": 75.62,
+    "depth_reduction_pct": 77.84
+  },
+  "compiler_suite_circuits": [
+    {
+      "circuit": "clifford_t_rev_4q_s43",
+      "n_qubits": 4,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 4,
+        "gate_count": 80,
+        "single_qubit_count": 45,
+        "two_qubit_count": 35,
+        "cnot_count": 35,
+        "t_count": 27,
+        "t_depth": 21,
+        "clifford_count": 53,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 27,
+        "depth": 63
+      },
+      "after": {
+        "n_qubits": 4,
+        "gate_count": 21,
+        "single_qubit_count": 13,
+        "two_qubit_count": 8,
+        "cnot_count": 8,
+        "t_count": 1,
+        "t_depth": 1,
+        "clifford_count": 20,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 1,
+        "depth": 15
+      },
+      "iterations": 2,
+      "applied_rules": {
+        "cancel_cnot_pair": 12,
+        "fuse_diagonal_pair": 12,
+        "cancel_h_pair": 3,
+        "cancel_diagonal_pair": 5,
+        "template_hzh_to_x": 1,
+        "template_x_diag_x": 1,
+        "template_cnot_triangle": 1
+      },
+      "t_count_reduction_pct": 96.3,
+      "two_qubit_reduction_pct": 77.14,
+      "gate_count_reduction_pct": 73.75,
+      "depth_reduction_pct": 76.19
+    },
+    {
+      "circuit": "clifford_t_rev_4q_s44",
+      "n_qubits": 4,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 4,
+        "gate_count": 80,
+        "single_qubit_count": 45,
+        "two_qubit_count": 35,
+        "cnot_count": 35,
+        "t_count": 27,
+        "t_depth": 14,
+        "clifford_count": 53,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 27,
+        "depth": 51
+      },
+      "after": {
+        "n_qubits": 4,
+        "gate_count": 19,
+        "single_qubit_count": 11,
+        "two_qubit_count": 8,
+        "cnot_count": 8,
+        "t_count": 1,
+        "t_depth": 1,
+        "clifford_count": 18,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 1,
+        "depth": 11
+      },
+      "iterations": 2,
+      "applied_rules": {
+        "cancel_cnot_pair": 12,
+        "fuse_diagonal_pair": 12,
+        "cancel_h_pair": 3,
+        "cancel_diagonal_pair": 5,
+        "template_hzh_to_x": 1,
+        "template_x_diag_x": 1,
+        "template_cnot_triangle": 1,
+        "phase_poly_canceled_term": 1,
+        "phase_poly_merged_term": 1
+      },
+      "t_count_reduction_pct": 96.3,
+      "two_qubit_reduction_pct": 77.14,
+      "gate_count_reduction_pct": 76.25,
+      "depth_reduction_pct": 78.43
+    },
+    {
+      "circuit": "clifford_t_rev_5q_s45",
+      "n_qubits": 5,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 5,
+        "gate_count": 80,
+        "single_qubit_count": 45,
+        "two_qubit_count": 35,
+        "cnot_count": 35,
+        "t_count": 27,
+        "t_depth": 22,
+        "clifford_count": 53,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 27,
+        "depth": 66
+      },
+      "after": {
+        "n_qubits": 5,
+        "gate_count": 18,
+        "single_qubit_count": 12,
+        "two_qubit_count": 6,
+        "cnot_count": 6,
+        "t_count": 1,
+        "t_depth": 1,
+        "clifford_count": 17,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 1,
+        "depth": 12
+      },
+      "iterations": 2,
+      "applied_rules": {
+        "cancel_cnot_pair": 13,
+        "fuse_diagonal_pair": 13,
+        "cancel_h_pair": 3,
+        "cancel_diagonal_pair": 5,
+        "template_hzh_to_x": 1,
+        "template_x_diag_x": 1,
+        "template_cnot_triangle": 1
+      },
+      "t_count_reduction_pct": 96.3,
+      "two_qubit_reduction_pct": 82.86,
+      "gate_count_reduction_pct": 77.5,
+      "depth_reduction_pct": 81.82
+    },
+    {
+      "circuit": "clifford_t_rev_5q_s46",
+      "n_qubits": 5,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 5,
+        "gate_count": 80,
+        "single_qubit_count": 45,
+        "two_qubit_count": 35,
+        "cnot_count": 35,
+        "t_count": 27,
+        "t_depth": 17,
+        "clifford_count": 53,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 27,
+        "depth": 52
+      },
+      "after": {
+        "n_qubits": 5,
+        "gate_count": 19,
+        "single_qubit_count": 11,
+        "two_qubit_count": 8,
+        "cnot_count": 8,
+        "t_count": 1,
+        "t_depth": 1,
+        "clifford_count": 18,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 1,
+        "depth": 11
+      },
+      "iterations": 2,
+      "applied_rules": {
+        "cancel_cnot_pair": 12,
+        "fuse_diagonal_pair": 12,
+        "cancel_h_pair": 3,
+        "cancel_diagonal_pair": 5,
+        "template_hzh_to_x": 1,
+        "template_x_diag_x": 1,
+        "template_cnot_triangle": 1,
+        "phase_poly_canceled_term": 1,
+        "phase_poly_merged_term": 1
+      },
+      "t_count_reduction_pct": 96.3,
+      "two_qubit_reduction_pct": 77.14,
+      "gate_count_reduction_pct": 76.25,
+      "depth_reduction_pct": 78.85
+    },
+    {
+      "circuit": "clifford_t_rev_6q_s47",
+      "n_qubits": 6,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 6,
+        "gate_count": 80,
+        "single_qubit_count": 45,
+        "two_qubit_count": 35,
+        "cnot_count": 35,
+        "t_count": 27,
+        "t_depth": 15,
+        "clifford_count": 53,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 27,
+        "depth": 52
+      },
+      "after": {
+        "n_qubits": 6,
+        "gate_count": 19,
+        "single_qubit_count": 11,
+        "two_qubit_count": 8,
+        "cnot_count": 8,
+        "t_count": 1,
+        "t_depth": 1,
+        "clifford_count": 18,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 1,
+        "depth": 11
+      },
+      "iterations": 2,
+      "applied_rules": {
+        "cancel_cnot_pair": 12,
+        "fuse_diagonal_pair": 12,
+        "cancel_h_pair": 3,
+        "cancel_diagonal_pair": 5,
+        "template_hzh_to_x": 1,
+        "template_x_diag_x": 1,
+        "template_cnot_triangle": 1,
+        "phase_poly_canceled_term": 1,
+        "phase_poly_merged_term": 1
+      },
+      "t_count_reduction_pct": 96.3,
+      "two_qubit_reduction_pct": 77.14,
+      "gate_count_reduction_pct": 76.25,
+      "depth_reduction_pct": 78.85
+    },
+    {
+      "circuit": "clifford_t_rev_6q_s48",
+      "n_qubits": 6,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 6,
+        "gate_count": 80,
+        "single_qubit_count": 45,
+        "two_qubit_count": 35,
+        "cnot_count": 35,
+        "t_count": 27,
+        "t_depth": 12,
+        "clifford_count": 53,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 27,
+        "depth": 50
+      },
+      "after": {
+        "n_qubits": 6,
+        "gate_count": 21,
+        "single_qubit_count": 13,
+        "two_qubit_count": 8,
+        "cnot_count": 8,
+        "t_count": 1,
+        "t_depth": 1,
+        "clifford_count": 20,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 1,
+        "depth": 14
+      },
+      "iterations": 2,
+      "applied_rules": {
+        "cancel_cnot_pair": 12,
+        "fuse_diagonal_pair": 12,
+        "cancel_h_pair": 3,
+        "cancel_diagonal_pair": 5,
+        "template_hzh_to_x": 1,
+        "template_x_diag_x": 1,
+        "template_cnot_triangle": 1
+      },
+      "t_count_reduction_pct": 96.3,
+      "two_qubit_reduction_pct": 77.14,
+      "gate_count_reduction_pct": 73.75,
+      "depth_reduction_pct": 72.0
+    }
+  ],
+  "compiler_qaoa_discrete_angles": [
+    {
+      "circuit": "qaoa_p2_qaoa_er6",
+      "n_qubits": 6,
+      "p": 2,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 6,
+        "gate_count": 48,
+        "single_qubit_count": 28,
+        "two_qubit_count": 20,
+        "cnot_count": 20,
+        "t_count": 10,
+        "t_depth": 7,
+        "clifford_count": 38,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 10,
+        "depth": 24
+      },
+      "after": {
+        "n_qubits": 6,
+        "gate_count": 48,
+        "single_qubit_count": 28,
+        "two_qubit_count": 20,
+        "cnot_count": 20,
+        "t_count": 10,
+        "t_depth": 7,
+        "clifford_count": 38,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 10,
+        "depth": 24
+      },
+      "iterations": 1,
+      "applied_rules": {
+        "canonicalize_rz_to_clifford_t": 10
+      },
+      "t_count_reduction_pct": 0.0,
+      "two_qubit_reduction_pct": 0.0,
+      "gate_count_reduction_pct": 0.0,
+      "depth_reduction_pct": 0.0
+    },
+    {
+      "circuit": "qaoa_p3_qaoa_er6",
+      "n_qubits": 6,
+      "p": 3,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 6,
+        "gate_count": 69,
+        "single_qubit_count": 39,
+        "two_qubit_count": 30,
+        "cnot_count": 30,
+        "t_count": 15,
+        "t_depth": 10,
+        "clifford_count": 54,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 15,
+        "depth": 34
+      },
+      "after": {
+        "n_qubits": 6,
+        "gate_count": 69,
+        "single_qubit_count": 39,
+        "two_qubit_count": 30,
+        "cnot_count": 30,
+        "t_count": 15,
+        "t_depth": 10,
+        "clifford_count": 54,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 15,
+        "depth": 34
+      },
+      "iterations": 1,
+      "applied_rules": {
+        "canonicalize_rz_to_clifford_t": 15
+      },
+      "t_count_reduction_pct": 0.0,
+      "two_qubit_reduction_pct": 0.0,
+      "gate_count_reduction_pct": 0.0,
+      "depth_reduction_pct": 0.0
+    },
+    {
+      "circuit": "qaoa_p2_qaoa_reg3_6",
+      "n_qubits": 6,
+      "p": 2,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 6,
+        "gate_count": 72,
+        "single_qubit_count": 36,
+        "two_qubit_count": 36,
+        "cnot_count": 36,
+        "t_count": 18,
+        "t_depth": 13,
+        "clifford_count": 54,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 18,
+        "depth": 42
+      },
+      "after": {
+        "n_qubits": 6,
+        "gate_count": 72,
+        "single_qubit_count": 36,
+        "two_qubit_count": 36,
+        "cnot_count": 36,
+        "t_count": 18,
+        "t_depth": 13,
+        "clifford_count": 54,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 18,
+        "depth": 42
+      },
+      "iterations": 1,
+      "applied_rules": {
+        "canonicalize_rz_to_clifford_t": 18
+      },
+      "t_count_reduction_pct": 0.0,
+      "two_qubit_reduction_pct": 0.0,
+      "gate_count_reduction_pct": 0.0,
+      "depth_reduction_pct": 0.0
+    },
+    {
+      "circuit": "qaoa_p3_qaoa_reg3_6",
+      "n_qubits": 6,
+      "p": 3,
+      "equivalence_fidelity": 1.0,
+      "before": {
+        "n_qubits": 6,
+        "gate_count": 105,
+        "single_qubit_count": 51,
+        "two_qubit_count": 54,
+        "cnot_count": 54,
+        "t_count": 27,
+        "t_depth": 19,
+        "clifford_count": 78,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 27,
+        "depth": 61
+      },
+      "after": {
+        "n_qubits": 6,
+        "gate_count": 105,
+        "single_qubit_count": 51,
+        "two_qubit_count": 54,
+        "cnot_count": 54,
+        "t_count": 27,
+        "t_depth": 19,
+        "clifford_count": 78,
+        "continuous_rotation_count": 0,
+        "estimated_t_count_eps_1e8": 27,
+        "depth": 61
+      },
+      "iterations": 1,
+      "applied_rules": {
+        "canonicalize_rz_to_clifford_t": 27
+      },
+      "t_count_reduction_pct": 0.0,
+      "two_qubit_reduction_pct": 0.0,
+      "gate_count_reduction_pct": 0.0,
+      "depth_reduction_pct": 0.0
+    }
+  ],
+  "instances": [
+    {
+      "graph": "er_n8_p45_a",
+      "family": "erdos_renyi",
+      "n_nodes": 8,
+      "n_edges": 11,
+      "exact_optimum": 10.0,
+      "brute_force": {
+        "graph_name": "er_n8_p45_a",
+        "family": "erdos_renyi",
+        "solver": "brute_force_exact",
+        "n_nodes": 8,
+        "n_edges": 11,
+        "cut_value": 10.0,
+        "exact_optimum": 10.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 113,
+        "evals": 128,
+        "wall_time_s": 0.0007377997972071171,
+        "extra": {
+          "optimal_states_mod_z2": 1
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "er_n8_p45_a",
+        "family": "erdos_renyi",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 8,
+        "n_edges": 11,
+        "cut_value": 10.0,
+        "exact_optimum": 10.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 142,
+        "evals": 504,
+        "wall_time_s": 0.019454299937933683,
+        "extra": {
+          "sdp_upper_bound": 9.999088,
+          "rounds": 64,
+          "rank": 5
+        }
+      },
+      "tabu_search": {
+        "graph_name": "er_n8_p45_a",
+        "family": "erdos_renyi",
+        "solver": "tabu_search",
+        "n_nodes": 8,
+        "n_edges": 11,
+        "cut_value": 10.0,
+        "exact_optimum": 10.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 113,
+        "evals": 5124,
+        "wall_time_s": 0.003095300169661641,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "er_n8_p45_a",
+        "family": "erdos_renyi",
+        "solver": "simulated_annealing",
+        "n_nodes": 8,
+        "n_edges": 11,
+        "cut_value": 10.0,
+        "exact_optimum": 10.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 142,
+        "evals": 4804,
+        "wall_time_s": 0.0072292000986635685,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "er_n8_p45_a",
+          "family": "erdos_renyi",
+          "n_nodes": 8,
+          "n_edges": 11,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 7.226557701808115,
+          "best_sampled_bitstring_cut": 10.0,
+          "exact_optimum": 10.0,
+          "approx_ratio": 0.7226557701808115,
+          "best_gammas": [
+            0.5910178
+          ],
+          "best_betas": [
+            0.34657774
+          ],
+          "evals": 137,
+          "wall_time_s": 0.03903099987655878,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 49,
+            "single_qubit_count": 27,
+            "two_qubit_count": 22,
+            "cnot_count": 22,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 30,
+            "continuous_rotation_count": 19,
+            "estimated_t_count_eps_1e8": 1520,
+            "depth": 29
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 49,
+            "single_qubit_count": 27,
+            "two_qubit_count": 22,
+            "cnot_count": 22,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 30,
+            "continuous_rotation_count": 19,
+            "estimated_t_count_eps_1e8": 1520,
+            "depth": 29
+          },
+          "equivalence_fidelity": 0.9999999999999973
+        },
+        "p2": {
+          "graph_name": "er_n8_p45_a",
+          "family": "erdos_renyi",
+          "n_nodes": 8,
+          "n_edges": 11,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 8.13428797973246,
+          "best_sampled_bitstring_cut": 10.0,
+          "exact_optimum": 10.0,
+          "approx_ratio": 0.813428797973246,
+          "best_gammas": [
+            0.47899995,
+            0.87393736
+          ],
+          "best_betas": [
+            0.5028345,
+            0.31549356
+          ],
+          "evals": 416,
+          "wall_time_s": 0.18844400020316243,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 90,
+            "single_qubit_count": 46,
+            "two_qubit_count": 44,
+            "cnot_count": 44,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 52,
+            "continuous_rotation_count": 38,
+            "estimated_t_count_eps_1e8": 3040,
+            "depth": 48
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 90,
+            "single_qubit_count": 46,
+            "two_qubit_count": 44,
+            "cnot_count": 44,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 52,
+            "continuous_rotation_count": 38,
+            "estimated_t_count_eps_1e8": 3040,
+            "depth": 48
+          },
+          "equivalence_fidelity": 0.9999999999999962
+        },
+        "p3": {
+          "graph_name": "er_n8_p45_a",
+          "family": "erdos_renyi",
+          "n_nodes": 8,
+          "n_edges": 11,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 8.874358654799547,
+          "best_sampled_bitstring_cut": 10.0,
+          "exact_optimum": 10.0,
+          "approx_ratio": 0.8874358654799547,
+          "best_gammas": [
+            0.44384739,
+            0.75569448,
+            0.86062995
+          ],
+          "best_betas": [
+            0.53311956,
+            0.43190595,
+            0.27098422
+          ],
+          "evals": 683,
+          "wall_time_s": 0.34238649997860193,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 131,
+            "single_qubit_count": 65,
+            "two_qubit_count": 66,
+            "cnot_count": 66,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 74,
+            "continuous_rotation_count": 57,
+            "estimated_t_count_eps_1e8": 4560,
+            "depth": 67
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 131,
+            "single_qubit_count": 65,
+            "two_qubit_count": 66,
+            "cnot_count": 66,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 74,
+            "continuous_rotation_count": 57,
+            "estimated_t_count_eps_1e8": 4560,
+            "depth": 67
+          },
+          "equivalence_fidelity": 1.0
+        }
+      }
+    },
+    {
+      "graph": "er_n8_p55_b",
+      "family": "erdos_renyi",
+      "n_nodes": 8,
+      "n_edges": 19,
+      "exact_optimum": 14.0,
+      "brute_force": {
+        "graph_name": "er_n8_p55_b",
+        "family": "erdos_renyi",
+        "solver": "brute_force_exact",
+        "n_nodes": 8,
+        "n_edges": 19,
+        "cut_value": 14.0,
+        "exact_optimum": 14.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 98,
+        "evals": 128,
+        "wall_time_s": 0.00034200004301965237,
+        "extra": {
+          "optimal_states_mod_z2": 2
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "er_n8_p55_b",
+        "family": "erdos_renyi",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 8,
+        "n_edges": 19,
+        "cut_value": 14.0,
+        "exact_optimum": 14.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 99,
+        "evals": 504,
+        "wall_time_s": 0.013454600004479289,
+        "extra": {
+          "sdp_upper_bound": 14.597212,
+          "rounds": 64,
+          "rank": 5
+        }
+      },
+      "tabu_search": {
+        "graph_name": "er_n8_p55_b",
+        "family": "erdos_renyi",
+        "solver": "tabu_search",
+        "n_nodes": 8,
+        "n_edges": 19,
+        "cut_value": 14.0,
+        "exact_optimum": 14.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 98,
+        "evals": 5124,
+        "wall_time_s": 0.003069499973207712,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "er_n8_p55_b",
+        "family": "erdos_renyi",
+        "solver": "simulated_annealing",
+        "n_nodes": 8,
+        "n_edges": 19,
+        "cut_value": 14.0,
+        "exact_optimum": 14.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 99,
+        "evals": 4804,
+        "wall_time_s": 0.005552199902012944,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "er_n8_p55_b",
+          "family": "erdos_renyi",
+          "n_nodes": 8,
+          "n_edges": 19,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 11.389976005992704,
+          "best_sampled_bitstring_cut": 14.0,
+          "exact_optimum": 14.0,
+          "approx_ratio": 0.8135697147137646,
+          "best_gammas": [
+            0.42579792
+          ],
+          "best_betas": [
+            0.30253563
+          ],
+          "evals": 135,
+          "wall_time_s": 0.031435800017789006,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 73,
+            "single_qubit_count": 35,
+            "two_qubit_count": 38,
+            "cnot_count": 38,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 46,
+            "continuous_rotation_count": 27,
+            "estimated_t_count_eps_1e8": 2160,
+            "depth": 35
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 73,
+            "single_qubit_count": 35,
+            "two_qubit_count": 38,
+            "cnot_count": 38,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 46,
+            "continuous_rotation_count": 27,
+            "estimated_t_count_eps_1e8": 2160,
+            "depth": 35
+          },
+          "equivalence_fidelity": 0.9999999999999947
+        },
+        "p2": {
+          "graph_name": "er_n8_p55_b",
+          "family": "erdos_renyi",
+          "n_nodes": 8,
+          "n_edges": 19,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 12.461642185232698,
+          "best_sampled_bitstring_cut": 14.0,
+          "exact_optimum": 14.0,
+          "approx_ratio": 0.8901172989451928,
+          "best_gammas": [
+            0.38072204,
+            0.65540394
+          ],
+          "best_betas": [
+            0.4573535,
+            0.30948182
+          ],
+          "evals": 414,
+          "wall_time_s": 0.1744106998667121,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 138,
+            "single_qubit_count": 62,
+            "two_qubit_count": 76,
+            "cnot_count": 76,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 84,
+            "continuous_rotation_count": 54,
+            "estimated_t_count_eps_1e8": 4320,
+            "depth": 57
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 138,
+            "single_qubit_count": 62,
+            "two_qubit_count": 76,
+            "cnot_count": 76,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 84,
+            "continuous_rotation_count": 54,
+            "estimated_t_count_eps_1e8": 4320,
+            "depth": 57
+          },
+          "equivalence_fidelity": 0.9999999999999987
+        },
+        "p3": {
+          "graph_name": "er_n8_p55_b",
+          "family": "erdos_renyi",
+          "n_nodes": 8,
+          "n_edges": 19,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 12.92847984616093,
+          "best_sampled_bitstring_cut": 14.0,
+          "exact_optimum": 14.0,
+          "approx_ratio": 0.923462846154352,
+          "best_gammas": [
+            0.32143546,
+            0.63268203,
+            0.69705102
+          ],
+          "best_betas": [
+            0.48582568,
+            0.41925228,
+            0.22533248
+          ],
+          "evals": 670,
+          "wall_time_s": 0.3242562999948859,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 203,
+            "single_qubit_count": 89,
+            "two_qubit_count": 114,
+            "cnot_count": 114,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 122,
+            "continuous_rotation_count": 81,
+            "estimated_t_count_eps_1e8": 6480,
+            "depth": 79
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 203,
+            "single_qubit_count": 89,
+            "two_qubit_count": 114,
+            "cnot_count": 114,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 122,
+            "continuous_rotation_count": 81,
+            "estimated_t_count_eps_1e8": 6480,
+            "depth": 79
+          },
+          "equivalence_fidelity": 1.0
+        }
+      }
+    },
+    {
+      "graph": "er_n10_p38_a",
+      "family": "erdos_renyi",
+      "n_nodes": 10,
+      "n_edges": 20,
+      "exact_optimum": 15.0,
+      "brute_force": {
+        "graph_name": "er_n10_p38_a",
+        "family": "erdos_renyi",
+        "solver": "brute_force_exact",
+        "n_nodes": 10,
+        "n_edges": 20,
+        "cut_value": 15.0,
+        "exact_optimum": 15.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 135,
+        "evals": 512,
+        "wall_time_s": 0.00042789988219738007,
+        "extra": {
+          "optimal_states_mod_z2": 4
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "er_n10_p38_a",
+        "family": "erdos_renyi",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 10,
+        "n_edges": 20,
+        "cut_value": 15.0,
+        "exact_optimum": 15.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 376,
+        "evals": 504,
+        "wall_time_s": 0.015790499979630113,
+        "extra": {
+          "sdp_upper_bound": 15.804252,
+          "rounds": 64,
+          "rank": 6
+        }
+      },
+      "tabu_search": {
+        "graph_name": "er_n10_p38_a",
+        "family": "erdos_renyi",
+        "solver": "tabu_search",
+        "n_nodes": 10,
+        "n_edges": 20,
+        "cut_value": 15.0,
+        "exact_optimum": 15.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 269,
+        "evals": 6404,
+        "wall_time_s": 0.003731100121513009,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "er_n10_p38_a",
+        "family": "erdos_renyi",
+        "solver": "simulated_annealing",
+        "n_nodes": 10,
+        "n_edges": 20,
+        "cut_value": 15.0,
+        "exact_optimum": 15.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 722,
+        "evals": 4804,
+        "wall_time_s": 0.005070100072771311,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "er_n10_p38_a",
+          "family": "erdos_renyi",
+          "n_nodes": 10,
+          "n_edges": 20,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 12.295373206822996,
+          "best_sampled_bitstring_cut": 15.0,
+          "exact_optimum": 15.0,
+          "approx_ratio": 0.819691547121533,
+          "best_gammas": [
+            0.47989984
+          ],
+          "best_betas": [
+            0.32378889
+          ],
+          "evals": 136,
+          "wall_time_s": 0.07021700008772314,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 80,
+            "single_qubit_count": 40,
+            "two_qubit_count": 40,
+            "cnot_count": 40,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 50,
+            "continuous_rotation_count": 30,
+            "estimated_t_count_eps_1e8": 2400,
+            "depth": 38
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 80,
+            "single_qubit_count": 40,
+            "two_qubit_count": 40,
+            "cnot_count": 40,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 50,
+            "continuous_rotation_count": 30,
+            "estimated_t_count_eps_1e8": 2400,
+            "depth": 38
+          },
+          "equivalence_fidelity": 0.9999999999999929
+        },
+        "p2": {
+          "graph_name": "er_n10_p38_a",
+          "family": "erdos_renyi",
+          "n_nodes": 10,
+          "n_edges": 20,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 13.376313777843121,
+          "best_sampled_bitstring_cut": 15.0,
+          "exact_optimum": 15.0,
+          "approx_ratio": 0.891754251856208,
+          "best_gammas": [
+            0.38220569,
+            0.73773738
+          ],
+          "best_betas": [
+            0.43642953,
+            0.27451994
+          ],
+          "evals": 409,
+          "wall_time_s": 0.338158399797976,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 150,
+            "single_qubit_count": 70,
+            "two_qubit_count": 80,
+            "cnot_count": 80,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 90,
+            "continuous_rotation_count": 60,
+            "estimated_t_count_eps_1e8": 4800,
+            "depth": 69
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 150,
+            "single_qubit_count": 70,
+            "two_qubit_count": 80,
+            "cnot_count": 80,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 90,
+            "continuous_rotation_count": 60,
+            "estimated_t_count_eps_1e8": 4800,
+            "depth": 69
+          },
+          "equivalence_fidelity": 0.9999999999999978
+        },
+        "p3": {
+          "graph_name": "er_n10_p38_a",
+          "family": "erdos_renyi",
+          "n_nodes": 10,
+          "n_edges": 20,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 13.966350420455761,
+          "best_sampled_bitstring_cut": 15.0,
+          "exact_optimum": 15.0,
+          "approx_ratio": 0.9310900280303841,
+          "best_gammas": [
+            0.3186043,
+            0.62674799,
+            0.72906257
+          ],
+          "best_betas": [
+            0.46362648,
+            0.33884229,
+            0.20622378
+          ],
+          "evals": 674,
+          "wall_time_s": 0.6488910000771284,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 220,
+            "single_qubit_count": 100,
+            "two_qubit_count": 120,
+            "cnot_count": 120,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 130,
+            "continuous_rotation_count": 90,
+            "estimated_t_count_eps_1e8": 7200,
+            "depth": 100
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 220,
+            "single_qubit_count": 100,
+            "two_qubit_count": 120,
+            "cnot_count": 120,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 130,
+            "continuous_rotation_count": 90,
+            "estimated_t_count_eps_1e8": 7200,
+            "depth": 100
+          },
+          "equivalence_fidelity": 0.9999999999999991
+        }
+      }
+    },
+    {
+      "graph": "reg3_n8_a",
+      "family": "d_regular",
+      "n_nodes": 8,
+      "n_edges": 12,
+      "exact_optimum": 10.0,
+      "brute_force": {
+        "graph_name": "reg3_n8_a",
+        "family": "d_regular",
+        "solver": "brute_force_exact",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 10.0,
+        "exact_optimum": 10.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 39,
+        "evals": 128,
+        "wall_time_s": 0.0002500000409781933,
+        "extra": {
+          "optimal_states_mod_z2": 4
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "reg3_n8_a",
+        "family": "d_regular",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 10.0,
+        "exact_optimum": 10.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 212,
+        "evals": 504,
+        "wall_time_s": 0.014502900186926126,
+        "extra": {
+          "sdp_upper_bound": 10.828427,
+          "rounds": 64,
+          "rank": 5
+        }
+      },
+      "tabu_search": {
+        "graph_name": "reg3_n8_a",
+        "family": "d_regular",
+        "solver": "tabu_search",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 10.0,
+        "exact_optimum": 10.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 212,
+        "evals": 5124,
+        "wall_time_s": 0.0030473999213427305,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "reg3_n8_a",
+        "family": "d_regular",
+        "solver": "simulated_annealing",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 10.0,
+        "exact_optimum": 10.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 43,
+        "evals": 4804,
+        "wall_time_s": 0.005111100152134895,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "reg3_n8_a",
+          "family": "d_regular",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 8.309401062857978,
+          "best_sampled_bitstring_cut": 10.0,
+          "exact_optimum": 10.0,
+          "approx_ratio": 0.8309401062857977,
+          "best_gammas": [
+            0.61551199
+          ],
+          "best_betas": [
+            0.39268006
+          ],
+          "evals": 136,
+          "wall_time_s": 0.034323500003665686,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 52,
+            "single_qubit_count": 28,
+            "two_qubit_count": 24,
+            "cnot_count": 24,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 32,
+            "continuous_rotation_count": 20,
+            "estimated_t_count_eps_1e8": 1600,
+            "depth": 20
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 52,
+            "single_qubit_count": 28,
+            "two_qubit_count": 24,
+            "cnot_count": 24,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 32,
+            "continuous_rotation_count": 20,
+            "estimated_t_count_eps_1e8": 1600,
+            "depth": 20
+          },
+          "equivalence_fidelity": 0.9999999999999969
+        },
+        "p2": {
+          "graph_name": "reg3_n8_a",
+          "family": "d_regular",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 9.24804853885803,
+          "best_sampled_bitstring_cut": 10.0,
+          "exact_optimum": 10.0,
+          "approx_ratio": 0.9248048538858029,
+          "best_gammas": [
+            0.44558508,
+            0.80735685
+          ],
+          "best_betas": [
+            0.53901881,
+            0.30287593
+          ],
+          "evals": 409,
+          "wall_time_s": 0.1605738999787718,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 96,
+            "single_qubit_count": 48,
+            "two_qubit_count": 48,
+            "cnot_count": 48,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 56,
+            "continuous_rotation_count": 40,
+            "estimated_t_count_eps_1e8": 3200,
+            "depth": 36
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 96,
+            "single_qubit_count": 48,
+            "two_qubit_count": 48,
+            "cnot_count": 48,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 56,
+            "continuous_rotation_count": 40,
+            "estimated_t_count_eps_1e8": 3200,
+            "depth": 36
+          },
+          "equivalence_fidelity": 0.9999999999999956
+        },
+        "p3": {
+          "graph_name": "reg3_n8_a",
+          "family": "d_regular",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 9.65816113937198,
+          "best_sampled_bitstring_cut": 10.0,
+          "exact_optimum": 10.0,
+          "approx_ratio": 0.965816113937198,
+          "best_gammas": [
+            0.42759148,
+            0.77245009,
+            1.00955613
+          ],
+          "best_betas": [
+            0.58523426,
+            0.44125426,
+            0.2103959
+          ],
+          "evals": 657,
+          "wall_time_s": 0.3196504998486489,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 140,
+            "single_qubit_count": 68,
+            "two_qubit_count": 72,
+            "cnot_count": 72,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 80,
+            "continuous_rotation_count": 60,
+            "estimated_t_count_eps_1e8": 4800,
+            "depth": 52
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 140,
+            "single_qubit_count": 68,
+            "two_qubit_count": 72,
+            "cnot_count": 72,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 80,
+            "continuous_rotation_count": 60,
+            "estimated_t_count_eps_1e8": 4800,
+            "depth": 52
+          },
+          "equivalence_fidelity": 0.999999999999996
+        }
+      }
+    },
+    {
+      "graph": "reg4_n8_a",
+      "family": "d_regular",
+      "n_nodes": 8,
+      "n_edges": 16,
+      "exact_optimum": 12.0,
+      "brute_force": {
+        "graph_name": "reg4_n8_a",
+        "family": "d_regular",
+        "solver": "brute_force_exact",
+        "n_nodes": 8,
+        "n_edges": 16,
+        "cut_value": 12.0,
+        "exact_optimum": 12.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 97,
+        "evals": 128,
+        "wall_time_s": 0.000283700181171298,
+        "extra": {
+          "optimal_states_mod_z2": 6
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "reg4_n8_a",
+        "family": "d_regular",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 8,
+        "n_edges": 16,
+        "cut_value": 12.0,
+        "exact_optimum": 12.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 109,
+        "evals": 504,
+        "wall_time_s": 0.01708139991387725,
+        "extra": {
+          "sdp_upper_bound": 12.847882,
+          "rounds": 64,
+          "rank": 5
+        }
+      },
+      "tabu_search": {
+        "graph_name": "reg4_n8_a",
+        "family": "d_regular",
+        "solver": "tabu_search",
+        "n_nodes": 8,
+        "n_edges": 16,
+        "cut_value": 12.0,
+        "exact_optimum": 12.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 113,
+        "evals": 5124,
+        "wall_time_s": 0.00376210012473166,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "reg4_n8_a",
+        "family": "d_regular",
+        "solver": "simulated_annealing",
+        "n_nodes": 8,
+        "n_edges": 16,
+        "cut_value": 12.0,
+        "exact_optimum": 12.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 113,
+        "evals": 4804,
+        "wall_time_s": 0.005222500069066882,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "reg4_n8_a",
+          "family": "d_regular",
+          "n_nodes": 8,
+          "n_edges": 16,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 10.051867441555885,
+          "best_sampled_bitstring_cut": 12.0,
+          "exact_optimum": 12.0,
+          "approx_ratio": 0.8376556201296571,
+          "best_gammas": [
+            3.62748366
+          ],
+          "best_betas": [
+            0.33563156
+          ],
+          "evals": 130,
+          "wall_time_s": 0.0390435999725014,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 64,
+            "single_qubit_count": 32,
+            "two_qubit_count": 32,
+            "cnot_count": 32,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 40,
+            "continuous_rotation_count": 24,
+            "estimated_t_count_eps_1e8": 1920,
+            "depth": 29
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 64,
+            "single_qubit_count": 32,
+            "two_qubit_count": 32,
+            "cnot_count": 32,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 40,
+            "continuous_rotation_count": 24,
+            "estimated_t_count_eps_1e8": 1920,
+            "depth": 29
+          },
+          "equivalence_fidelity": 0.9999999999999978
+        },
+        "p2": {
+          "graph_name": "reg4_n8_a",
+          "family": "d_regular",
+          "n_nodes": 8,
+          "n_edges": 16,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 11.003711037263905,
+          "best_sampled_bitstring_cut": 12.0,
+          "exact_optimum": 12.0,
+          "approx_ratio": 0.9169759197719921,
+          "best_gammas": [
+            3.5322604,
+            3.86262028
+          ],
+          "best_betas": [
+            0.47370643,
+            0.28553072
+          ],
+          "evals": 403,
+          "wall_time_s": 0.16560539999045432,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 120,
+            "single_qubit_count": 56,
+            "two_qubit_count": 64,
+            "cnot_count": 64,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 72,
+            "continuous_rotation_count": 48,
+            "estimated_t_count_eps_1e8": 3840,
+            "depth": 48
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 120,
+            "single_qubit_count": 56,
+            "two_qubit_count": 64,
+            "cnot_count": 64,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 72,
+            "continuous_rotation_count": 48,
+            "estimated_t_count_eps_1e8": 3840,
+            "depth": 48
+          },
+          "equivalence_fidelity": 0.9999999999999982
+        },
+        "p3": {
+          "graph_name": "reg4_n8_a",
+          "family": "d_regular",
+          "n_nodes": 8,
+          "n_edges": 16,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 11.475417631483277,
+          "best_sampled_bitstring_cut": 12.0,
+          "exact_optimum": 12.0,
+          "approx_ratio": 0.9562848026236064,
+          "best_gammas": [
+            3.48055148,
+            3.78393513,
+            3.91021596
+          ],
+          "best_betas": [
+            0.50948121,
+            0.38592274,
+            0.20582246
+          ],
+          "evals": 665,
+          "wall_time_s": 0.4033386998344213,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 176,
+            "single_qubit_count": 80,
+            "two_qubit_count": 96,
+            "cnot_count": 96,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 104,
+            "continuous_rotation_count": 72,
+            "estimated_t_count_eps_1e8": 5760,
+            "depth": 67
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 176,
+            "single_qubit_count": 80,
+            "two_qubit_count": 96,
+            "cnot_count": 96,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 104,
+            "continuous_rotation_count": 72,
+            "estimated_t_count_eps_1e8": 5760,
+            "depth": 67
+          },
+          "equivalence_fidelity": 0.9999999999999996
+        }
+      }
+    },
+    {
+      "graph": "reg3_n10_a",
+      "family": "d_regular",
+      "n_nodes": 10,
+      "n_edges": 15,
+      "exact_optimum": 13.0,
+      "brute_force": {
+        "graph_name": "reg3_n10_a",
+        "family": "d_regular",
+        "solver": "brute_force_exact",
+        "n_nodes": 10,
+        "n_edges": 15,
+        "cut_value": 13.0,
+        "exact_optimum": 13.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 79,
+        "evals": 512,
+        "wall_time_s": 0.0002995000686496496,
+        "extra": {
+          "optimal_states_mod_z2": 3
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "reg3_n10_a",
+        "family": "d_regular",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 10,
+        "n_edges": 15,
+        "cut_value": 13.0,
+        "exact_optimum": 13.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 79,
+        "evals": 504,
+        "wall_time_s": 0.0179063999094069,
+        "extra": {
+          "sdp_upper_bound": 13.331218,
+          "rounds": 64,
+          "rank": 6
+        }
+      },
+      "tabu_search": {
+        "graph_name": "reg3_n10_a",
+        "family": "d_regular",
+        "solver": "tabu_search",
+        "n_nodes": 10,
+        "n_edges": 15,
+        "cut_value": 13.0,
+        "exact_optimum": 13.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 696,
+        "evals": 6404,
+        "wall_time_s": 0.004175199894234538,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "reg3_n10_a",
+        "family": "d_regular",
+        "solver": "simulated_annealing",
+        "n_nodes": 10,
+        "n_edges": 15,
+        "cut_value": 13.0,
+        "exact_optimum": 13.0,
+        "approx_ratio": 1.0,
+        "best_bitstring": 199,
+        "evals": 4804,
+        "wall_time_s": 0.005186999915167689,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "reg3_n10_a",
+          "family": "d_regular",
+          "n_nodes": 10,
+          "n_edges": 15,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 10.226410621454715,
+          "best_sampled_bitstring_cut": 13.0,
+          "exact_optimum": 13.0,
+          "approx_ratio": 0.7866469708811319,
+          "best_gammas": [
+            3.74344041
+          ],
+          "best_betas": [
+            1.19222672
+          ],
+          "evals": 145,
+          "wall_time_s": 0.08198500005528331,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 65,
+            "single_qubit_count": 35,
+            "two_qubit_count": 30,
+            "cnot_count": 30,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 40,
+            "continuous_rotation_count": 25,
+            "estimated_t_count_eps_1e8": 2000,
+            "depth": 23
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 65,
+            "single_qubit_count": 35,
+            "two_qubit_count": 30,
+            "cnot_count": 30,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 40,
+            "continuous_rotation_count": 25,
+            "estimated_t_count_eps_1e8": 2000,
+            "depth": 23
+          },
+          "equivalence_fidelity": 0.9999999999999958
+        },
+        "p2": {
+          "graph_name": "reg3_n10_a",
+          "family": "d_regular",
+          "n_nodes": 10,
+          "n_edges": 15,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 11.295883635140786,
+          "best_sampled_bitstring_cut": 13.0,
+          "exact_optimum": 13.0,
+          "approx_ratio": 0.8689141257800604,
+          "best_gammas": [
+            3.60314936,
+            3.99735426
+          ],
+          "best_betas": [
+            1.02215577,
+            1.87514283
+          ],
+          "evals": 426,
+          "wall_time_s": 0.34025210002437234,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 120,
+            "single_qubit_count": 60,
+            "two_qubit_count": 60,
+            "cnot_count": 60,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 70,
+            "continuous_rotation_count": 50,
+            "estimated_t_count_eps_1e8": 4000,
+            "depth": 36
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 120,
+            "single_qubit_count": 60,
+            "two_qubit_count": 60,
+            "cnot_count": 60,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 70,
+            "continuous_rotation_count": 50,
+            "estimated_t_count_eps_1e8": 4000,
+            "depth": 36
+          },
+          "equivalence_fidelity": 0.9999999999999956
+        },
+        "p3": {
+          "graph_name": "reg3_n10_a",
+          "family": "d_regular",
+          "n_nodes": 10,
+          "n_edges": 15,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 11.809535266096573,
+          "best_sampled_bitstring_cut": 13.0,
+          "exact_optimum": 13.0,
+          "approx_ratio": 0.9084257896997363,
+          "best_gammas": [
+            3.47158052,
+            3.77584798,
+            3.96033972
+          ],
+          "best_betas": [
+            1.03054265,
+            2.00615344,
+            1.29147801
+          ],
+          "evals": 669,
+          "wall_time_s": 0.6393498999532312,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 175,
+            "single_qubit_count": 85,
+            "two_qubit_count": 90,
+            "cnot_count": 90,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 100,
+            "continuous_rotation_count": 75,
+            "estimated_t_count_eps_1e8": 6000,
+            "depth": 49
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 175,
+            "single_qubit_count": 85,
+            "two_qubit_count": 90,
+            "cnot_count": 90,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 100,
+            "continuous_rotation_count": 75,
+            "estimated_t_count_eps_1e8": 6000,
+            "depth": 49
+          },
+          "equivalence_fidelity": 0.9999999999999933
+        }
+      }
+    },
+    {
+      "graph": "wring_n8_a",
+      "family": "weighted",
+      "n_nodes": 8,
+      "n_edges": 12,
+      "exact_optimum": 18.069999999999997,
+      "brute_force": {
+        "graph_name": "wring_n8_a",
+        "family": "weighted",
+        "solver": "brute_force_exact",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 18.069999999999997,
+        "exact_optimum": 18.069999999999997,
+        "approx_ratio": 1.0,
+        "best_bitstring": 85,
+        "evals": 128,
+        "wall_time_s": 0.0002359000500291586,
+        "extra": {
+          "optimal_states_mod_z2": 1
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "wring_n8_a",
+        "family": "weighted",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 18.069999999999997,
+        "exact_optimum": 18.069999999999997,
+        "approx_ratio": 1.0,
+        "best_bitstring": 85,
+        "evals": 504,
+        "wall_time_s": 0.014233400113880634,
+        "extra": {
+          "sdp_upper_bound": 18.066479,
+          "rounds": 64,
+          "rank": 5
+        }
+      },
+      "tabu_search": {
+        "graph_name": "wring_n8_a",
+        "family": "weighted",
+        "solver": "tabu_search",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 18.069999999999997,
+        "exact_optimum": 18.069999999999997,
+        "approx_ratio": 1.0,
+        "best_bitstring": 85,
+        "evals": 5124,
+        "wall_time_s": 0.005554300034418702,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "wring_n8_a",
+        "family": "weighted",
+        "solver": "simulated_annealing",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 18.07,
+        "exact_optimum": 18.069999999999997,
+        "approx_ratio": 1.0000000000000002,
+        "best_bitstring": 85,
+        "evals": 4804,
+        "wall_time_s": 0.005631599808111787,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "wring_n8_a",
+          "family": "weighted",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 13.155612283544173,
+          "best_sampled_bitstring_cut": 18.069999999999997,
+          "exact_optimum": 18.069999999999997,
+          "approx_ratio": 0.7280360975951398,
+          "best_gammas": [
+            0.35569448
+          ],
+          "best_betas": [
+            0.38478906
+          ],
+          "evals": 134,
+          "wall_time_s": 0.02612199983559549,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 52,
+            "single_qubit_count": 28,
+            "two_qubit_count": 24,
+            "cnot_count": 24,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 32,
+            "continuous_rotation_count": 20,
+            "estimated_t_count_eps_1e8": 1600,
+            "depth": 26
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 52,
+            "single_qubit_count": 28,
+            "two_qubit_count": 24,
+            "cnot_count": 24,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 32,
+            "continuous_rotation_count": 20,
+            "estimated_t_count_eps_1e8": 1600,
+            "depth": 26
+          },
+          "equivalence_fidelity": 0.999999999999996
+        },
+        "p2": {
+          "graph_name": "wring_n8_a",
+          "family": "weighted",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 14.908486156296476,
+          "best_sampled_bitstring_cut": 18.069999999999997,
+          "exact_optimum": 18.069999999999997,
+          "approx_ratio": 0.8250407391420298,
+          "best_gammas": [
+            0.28284392,
+            0.48598131
+          ],
+          "best_betas": [
+            0.54391519,
+            0.32355294
+          ],
+          "evals": 415,
+          "wall_time_s": 0.1703733999747783,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 96,
+            "single_qubit_count": 48,
+            "two_qubit_count": 48,
+            "cnot_count": 48,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 56,
+            "continuous_rotation_count": 40,
+            "estimated_t_count_eps_1e8": 3200,
+            "depth": 42
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 96,
+            "single_qubit_count": 48,
+            "two_qubit_count": 48,
+            "cnot_count": 48,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 56,
+            "continuous_rotation_count": 40,
+            "estimated_t_count_eps_1e8": 3200,
+            "depth": 42
+          },
+          "equivalence_fidelity": 0.9999999999999991
+        },
+        "p3": {
+          "graph_name": "wring_n8_a",
+          "family": "weighted",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 16.271898067063137,
+          "best_sampled_bitstring_cut": 18.069999999999997,
+          "exact_optimum": 18.069999999999997,
+          "approx_ratio": 0.9004924220842911,
+          "best_gammas": [
+            0.26029016,
+            0.44342775,
+            0.50032574
+          ],
+          "best_betas": [
+            0.59189778,
+            0.49516264,
+            0.2963637
+          ],
+          "evals": 679,
+          "wall_time_s": 0.2705343998968601,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 140,
+            "single_qubit_count": 68,
+            "two_qubit_count": 72,
+            "cnot_count": 72,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 80,
+            "continuous_rotation_count": 60,
+            "estimated_t_count_eps_1e8": 4800,
+            "depth": 58
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 140,
+            "single_qubit_count": 68,
+            "two_qubit_count": 72,
+            "cnot_count": 72,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 80,
+            "continuous_rotation_count": 60,
+            "estimated_t_count_eps_1e8": 4800,
+            "depth": 58
+          },
+          "equivalence_fidelity": 0.9999999999999973
+        }
+      }
+    },
+    {
+      "graph": "wring_n8_b",
+      "family": "weighted",
+      "n_nodes": 8,
+      "n_edges": 12,
+      "exact_optimum": 20.89,
+      "brute_force": {
+        "graph_name": "wring_n8_b",
+        "family": "weighted",
+        "solver": "brute_force_exact",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 20.89,
+        "exact_optimum": 20.89,
+        "approx_ratio": 1.0,
+        "best_bitstring": 75,
+        "evals": 128,
+        "wall_time_s": 0.00013340008445084095,
+        "extra": {
+          "optimal_states_mod_z2": 1
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "wring_n8_b",
+        "family": "weighted",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 20.89,
+        "exact_optimum": 20.89,
+        "approx_ratio": 1.0,
+        "best_bitstring": 75,
+        "evals": 504,
+        "wall_time_s": 0.008240599883720279,
+        "extra": {
+          "sdp_upper_bound": 21.325481,
+          "rounds": 64,
+          "rank": 5
+        }
+      },
+      "tabu_search": {
+        "graph_name": "wring_n8_b",
+        "family": "weighted",
+        "solver": "tabu_search",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 20.889999999999997,
+        "exact_optimum": 20.89,
+        "approx_ratio": 0.9999999999999998,
+        "best_bitstring": 75,
+        "evals": 5124,
+        "wall_time_s": 0.0018204001244157553,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "wring_n8_b",
+        "family": "weighted",
+        "solver": "simulated_annealing",
+        "n_nodes": 8,
+        "n_edges": 12,
+        "cut_value": 20.889999999999997,
+        "exact_optimum": 20.89,
+        "approx_ratio": 0.9999999999999998,
+        "best_bitstring": 75,
+        "evals": 4804,
+        "wall_time_s": 0.004009600030258298,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "wring_n8_b",
+          "family": "weighted",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 16.978389795918204,
+          "best_sampled_bitstring_cut": 20.89,
+          "exact_optimum": 20.89,
+          "approx_ratio": 0.8127520246968982,
+          "best_gammas": [
+            0.27105882
+          ],
+          "best_betas": [
+            0.34807631
+          ],
+          "evals": 128,
+          "wall_time_s": 0.019915100187063217,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 52,
+            "single_qubit_count": 28,
+            "two_qubit_count": 24,
+            "cnot_count": 24,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 32,
+            "continuous_rotation_count": 20,
+            "estimated_t_count_eps_1e8": 1600,
+            "depth": 32
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 52,
+            "single_qubit_count": 28,
+            "two_qubit_count": 24,
+            "cnot_count": 24,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 32,
+            "continuous_rotation_count": 20,
+            "estimated_t_count_eps_1e8": 1600,
+            "depth": 32
+          },
+          "equivalence_fidelity": 0.9999999999999973
+        },
+        "p2": {
+          "graph_name": "wring_n8_b",
+          "family": "weighted",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 18.248863496955085,
+          "best_sampled_bitstring_cut": 20.89,
+          "exact_optimum": 20.89,
+          "approx_ratio": 0.8735693392510812,
+          "best_gammas": [
+            0.21079064,
+            0.43160158
+          ],
+          "best_betas": [
+            0.45715368,
+            0.23707782
+          ],
+          "evals": 397,
+          "wall_time_s": 0.09487469983287156,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 96,
+            "single_qubit_count": 48,
+            "two_qubit_count": 48,
+            "cnot_count": 48,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 56,
+            "continuous_rotation_count": 40,
+            "estimated_t_count_eps_1e8": 3200,
+            "depth": 48
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 96,
+            "single_qubit_count": 48,
+            "two_qubit_count": 48,
+            "cnot_count": 48,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 56,
+            "continuous_rotation_count": 40,
+            "estimated_t_count_eps_1e8": 3200,
+            "depth": 48
+          },
+          "equivalence_fidelity": 0.9999999999999947
+        },
+        "p3": {
+          "graph_name": "wring_n8_b",
+          "family": "weighted",
+          "n_nodes": 8,
+          "n_edges": 12,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 19.055810633008655,
+          "best_sampled_bitstring_cut": 20.89,
+          "exact_optimum": 20.89,
+          "approx_ratio": 0.9121977325518743,
+          "best_gammas": [
+            0.19348687,
+            0.37964329,
+            0.45760206
+          ],
+          "best_betas": [
+            0.51925883,
+            0.35111564,
+            0.20249808
+          ],
+          "evals": 632,
+          "wall_time_s": 0.24552799994125962,
+          "raw_metrics": {
+            "n_qubits": 8,
+            "gate_count": 140,
+            "single_qubit_count": 68,
+            "two_qubit_count": 72,
+            "cnot_count": 72,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 80,
+            "continuous_rotation_count": 60,
+            "estimated_t_count_eps_1e8": 4800,
+            "depth": 70
+          },
+          "opt_metrics": {
+            "n_qubits": 8,
+            "gate_count": 140,
+            "single_qubit_count": 68,
+            "two_qubit_count": 72,
+            "cnot_count": 72,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 80,
+            "continuous_rotation_count": 60,
+            "estimated_t_count_eps_1e8": 4800,
+            "depth": 70
+          },
+          "equivalence_fidelity": 0.9999999999999964
+        }
+      }
+    },
+    {
+      "graph": "wring_n10_a",
+      "family": "weighted",
+      "n_nodes": 10,
+      "n_edges": 15,
+      "exact_optimum": 22.7,
+      "brute_force": {
+        "graph_name": "wring_n10_a",
+        "family": "weighted",
+        "solver": "brute_force_exact",
+        "n_nodes": 10,
+        "n_edges": 15,
+        "cut_value": 22.7,
+        "exact_optimum": 22.7,
+        "approx_ratio": 1.0,
+        "best_bitstring": 341,
+        "evals": 512,
+        "wall_time_s": 0.000417300034314394,
+        "extra": {
+          "optimal_states_mod_z2": 1
+        }
+      },
+      "gw_sdp": {
+        "graph_name": "wring_n10_a",
+        "family": "weighted",
+        "solver": "gw_sdp_rounding",
+        "n_nodes": 10,
+        "n_edges": 15,
+        "cut_value": 22.7,
+        "exact_optimum": 22.7,
+        "approx_ratio": 1.0,
+        "best_bitstring": 682,
+        "evals": 504,
+        "wall_time_s": 0.017370800022035837,
+        "extra": {
+          "sdp_upper_bound": 23.200372,
+          "rounds": 64,
+          "rank": 6
+        }
+      },
+      "tabu_search": {
+        "graph_name": "wring_n10_a",
+        "family": "weighted",
+        "solver": "tabu_search",
+        "n_nodes": 10,
+        "n_edges": 15,
+        "cut_value": 22.7,
+        "exact_optimum": 22.7,
+        "approx_ratio": 1.0,
+        "best_bitstring": 682,
+        "evals": 6404,
+        "wall_time_s": 0.0041253999806940556,
+        "extra": {
+          "max_iters": 160,
+          "tabu_tenure": 5,
+          "restarts": 4
+        }
+      },
+      "simulated_annealing": {
+        "graph_name": "wring_n10_a",
+        "family": "weighted",
+        "solver": "simulated_annealing",
+        "n_nodes": 10,
+        "n_edges": 15,
+        "cut_value": 22.7,
+        "exact_optimum": 22.7,
+        "approx_ratio": 1.0,
+        "best_bitstring": 341,
+        "evals": 4804,
+        "wall_time_s": 0.0053085999097675085,
+        "extra": {
+          "steps": 1200,
+          "restarts": 4
+        }
+      },
+      "qaoa": {
+        "p1": {
+          "graph_name": "wring_n10_a",
+          "family": "weighted",
+          "n_nodes": 10,
+          "n_edges": 15,
+          "p": 1,
+          "method": "hybrid",
+          "expected_cut": 17.965125846724618,
+          "best_sampled_bitstring_cut": 22.7,
+          "exact_optimum": 22.7,
+          "approx_ratio": 0.7914152355385294,
+          "best_gammas": [
+            0.30243549
+          ],
+          "best_betas": [
+            0.35292088
+          ],
+          "evals": 124,
+          "wall_time_s": 0.053160700015723705,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 65,
+            "single_qubit_count": 35,
+            "two_qubit_count": 30,
+            "cnot_count": 30,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 40,
+            "continuous_rotation_count": 25,
+            "estimated_t_count_eps_1e8": 2000,
+            "depth": 32
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 65,
+            "single_qubit_count": 35,
+            "two_qubit_count": 30,
+            "cnot_count": 30,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 40,
+            "continuous_rotation_count": 25,
+            "estimated_t_count_eps_1e8": 2000,
+            "depth": 32
+          },
+          "equivalence_fidelity": 0.9999999999999964
+        },
+        "p2": {
+          "graph_name": "wring_n10_a",
+          "family": "weighted",
+          "n_nodes": 10,
+          "n_edges": 15,
+          "p": 2,
+          "method": "hybrid",
+          "expected_cut": 19.603062665364384,
+          "best_sampled_bitstring_cut": 22.7,
+          "exact_optimum": 22.7,
+          "approx_ratio": 0.8635710425270654,
+          "best_gammas": [
+            0.23857913,
+            0.46569909
+          ],
+          "best_betas": [
+            0.45494727,
+            0.25309444
+          ],
+          "evals": 399,
+          "wall_time_s": 0.25625370000489056,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 120,
+            "single_qubit_count": 60,
+            "two_qubit_count": 60,
+            "cnot_count": 60,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 70,
+            "continuous_rotation_count": 50,
+            "estimated_t_count_eps_1e8": 4000,
+            "depth": 45
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 120,
+            "single_qubit_count": 60,
+            "two_qubit_count": 60,
+            "cnot_count": 60,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 70,
+            "continuous_rotation_count": 50,
+            "estimated_t_count_eps_1e8": 4000,
+            "depth": 45
+          },
+          "equivalence_fidelity": 0.9999999999999971
+        },
+        "p3": {
+          "graph_name": "wring_n10_a",
+          "family": "weighted",
+          "n_nodes": 10,
+          "n_edges": 15,
+          "p": 3,
+          "method": "hybrid",
+          "expected_cut": 20.49155589357842,
+          "best_sampled_bitstring_cut": 22.7,
+          "exact_optimum": 22.7,
+          "approx_ratio": 0.9027117133734986,
+          "best_gammas": [
+            0.20194053,
+            0.38879163,
+            0.46414729
+          ],
+          "best_betas": [
+            0.48859573,
+            0.32245258,
+            0.1904427
+          ],
+          "evals": 651,
+          "wall_time_s": 0.5212597001809627,
+          "raw_metrics": {
+            "n_qubits": 10,
+            "gate_count": 175,
+            "single_qubit_count": 85,
+            "two_qubit_count": 90,
+            "cnot_count": 90,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 100,
+            "continuous_rotation_count": 75,
+            "estimated_t_count_eps_1e8": 6000,
+            "depth": 67
+          },
+          "opt_metrics": {
+            "n_qubits": 10,
+            "gate_count": 175,
+            "single_qubit_count": 85,
+            "two_qubit_count": 90,
+            "cnot_count": 90,
+            "t_count": 0,
+            "t_depth": 0,
+            "clifford_count": 100,
+            "continuous_rotation_count": 75,
+            "estimated_t_count_eps_1e8": 6000,
+            "depth": 67
+          },
+          "equivalence_fidelity": 0.9999999999999967
+        }
+      }
+    }
+  ],
+  "total_wall_time_s": 8.836,
+  "artifacts": {
+    "json": "benchmark_summary.json",
+    "csv": "benchmark_table.csv",
+    "plot": "qaoa_vs_classical_benchmark.png"
+  }
+}
